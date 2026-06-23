@@ -10,12 +10,12 @@ import streamlit as st
 if __package__ in {None, ""}:
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from paper_finder.exports import export_to_csv, export_to_markdown
-from paper_finder.openalex_client import OpenAlexClient
-from paper_finder.plot_builder import build_scatter_plot
-from paper_finder.query_builder import filter_dataframe
-from paper_finder.ranking import rank_dataframe
-from paper_finder.table_builder import render_results_table
+from exports import export_to_csv, export_to_markdown
+from openalex_client import OpenAlexClient
+from plot_builder import build_scatter_plot
+from query_builder import filter_dataframe
+from ranking import rank_dataframe
+from table_builder import render_results_table
 
 
 st.set_page_config(page_title="Research Paper Finder", layout="wide")
