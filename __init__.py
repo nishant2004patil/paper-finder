@@ -1,0 +1,1 @@
+"""Package marker for the research paper finder application."""
